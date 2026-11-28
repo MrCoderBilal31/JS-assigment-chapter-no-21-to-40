@@ -1,3 +1,5 @@
+// chapter no: 21 to 25
+
 // Question no: 1
 // Answer no : 1
 
@@ -143,3 +145,101 @@ console.log("User input: " + userInput + "<br>");
 ;
 console.log("Last character of input: " + lastChar);
 ;
+
+// chapter no:26 to 30
+
+// Quesion no: 1
+// Answer no: 1
+
+var usernam = prompt("Enter a positive number:");
+
+var round = Math.round(usernam);
+
+var floor = Math.floor(usernam);
+
+var ceil = Math.ceil(usernam);
+
+console.log(usernam);
+console.log(round);
+console.log(floor);
+console.log(ceil);
+
+// Quesion no: 2
+// Answer no: 2
+
+var usernam = prompt("Enter a negative number:");
+
+var round = Math.round(usernam);
+
+var floor = Math.floor(usernam);
+
+var ceil = Math.ceil(usernam);
+
+console.log(usernam);
+console.log(round);
+console.log(floor);
+console.log(ceil);
+
+// / Quesion no: 3
+// Answer no: 3
+
+var usernum = Number(prompt("Ennter a number (-4 me ho ya sadha 5)"));
+var abs = Math.abs(usernum);
+
+console.log("The absolute value of " + usernum + " is " + abs);
+
+
+// / Quesion no: 4
+// Answer no: 4
+
+var random = Math.floor(Math.random() *6) + 1;
+
+console.log("random value:" + random);
+
+// / Quesion no: 5
+// Answer no: 5
+
+var coin = Math.floor(Math.random() *2) + 1;
+
+if (coin === 2) {
+  console.log(coin + "<br>");
+  
+  console.log("random coin value: Head");
+  ;
+  
+}else{
+  console.log(coin + "<br>");
+  
+  console.log("random coin value: Tail");
+  ;
+}
+
+
+
+
+var hundredNam = Math.floor(Math.random() * 100) + 1;
+
+console.log("random number 1 to 100" + hundredNam + " ");
+
+// / Quesion no: 6
+// Answer no: 6
+
+var waigthInput = prompt("Enter your weight in kilogram");
+
+var weight = parseFloat(waigthInput);
+
+console.log("The weight of user is " + weight + " kilograms");
+
+// / Quesion no: 7
+// Answer no: 7
+
+var secretNum = Math.floor(Math.random() * 10) + 1;
+console.log(secretNum);
+
+var gusseNum = Number(prompt("Enter your number 1 to 10 "));
+
+if(gusseNum === secretNum){
+  alert("Congratulations!")
+}else{
+  alert("Try again!")
+}
