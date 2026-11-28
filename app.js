@@ -214,15 +214,16 @@ if (coin === 2) {
   ;
 }
 
-
+// / Quesion no: 6
+// Answer no: 6
 
 
 var hundredNam = Math.floor(Math.random() * 100) + 1;
 
 console.log("random number 1 to 100" + hundredNam + " ");
 
-// / Quesion no: 6
-// Answer no: 6
+// / Quesion no: 7
+// Answer no: 7
 
 var waigthInput = prompt("Enter your weight in kilogram");
 
@@ -230,8 +231,8 @@ var weight = parseFloat(waigthInput);
 
 console.log("The weight of user is " + weight + " kilograms");
 
-// / Quesion no: 7
-// Answer no: 7
+// / Quesion no: 8
+// Answer no: 8
 
 var secretNum = Math.floor(Math.random() * 10) + 1;
 console.log(secretNum);
